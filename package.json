@@ -1,0 +1,12 @@
+{
+  "name": "backend-podcast-downloader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "download": "node scripts/download-podcast.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
